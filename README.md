@@ -1,2 +1,0 @@
-# tgapp
-pervaya rabota tg
